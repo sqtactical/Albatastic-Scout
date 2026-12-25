@@ -10,6 +10,8 @@
 
 ### PCB compacta para nodos solares sencillos y clientes de despliegue rápido
 
+> 🆕 **[Scout v2.1 y Scout 2.4G v2.1](Archivos%20v2.1/README.md)** 🚧 *Por testear*: cargador MPPT y buck-boost integrados en la placa, conector GPS y dos I2C. Tienen sus propios materiales y montaje; lo que sigue corresponde a las versiones v1.x.
+
 **Albatastic Scout** es una placa *barebones* de la familia Albatastic diseñada específicamente para actuar como nodo cliente solar sencillo. Es ideal para clientes finales y/o nodos temporales de despliegue rápido (acampadas, rutas, cruceros, etc.). Su diseño estilizado optimiza el espacio para albergar una gran capacidad de energía y compatibilidad de radio sin añadir florituras innecesarias.
 
 ### 🛠️ Características Principales
@@ -136,6 +138,8 @@ Se recomienda realizar el ensamblaje siguiendo el método "de dentro hacia fuera
 ## 🇬🇧 English
 
 ### Compact PCB for simple solar nodes and quick-deployment clients
+
+> 🆕 **[Scout v2.1 and Scout 2.4G v2.1](Archivos%20v2.1/README.md)** 🚧 *Untested*: on-board MPPT charger and buck-boost, GPS header and two I2C connectors. They have their own BOM and assembly guide; the text below covers the v1.x versions.
 
 **Albatastic Scout** is a barebones board from the Albatastic family, specifically designed to act as a simple solar client node. It is ideal for lightweight client setups and/or temporary rapid-deployment nodes (camping, hiking, cruises, etc.). Its streamlined layout optimizes space to accommodate high battery capacity and multi-radio compatibility without unnecessary frills.
 
@@ -265,6 +269,13 @@ Assembly should proceed using the "inside-out" method (solder the lowest-profile
 <details>
 <summary><b>Click to expand / Clic para desplegar</b></summary>
 <br>
+
+### 🚧 [v2.1](Archivos%20v2.1/README.md) y / and [2.4G v2.1](Archivos%20v2.1/README.md) - Por testear / Untested
+- **Añadido / Added:** Cargador solar MPPT BQ25798 y buck-boost TPS63020 integrados, sin módulos externos / On-board BQ25798 MPPT solar charger and TPS63020 buck-boost, no external modules.
+- **Añadido / Added:** Conector GPS con alimentación conmutada y dos conectores I2C / GPS header with switched power and two I2C connectors.
+- **Añadido / Added:** La 2.4G v2.1 admite LoRa1121F33-2G4, VG2392S240X0M3, E28 y E80 / The 2.4G v2.1 supports LoRa1121F33-2G4, VG2392S240X0M3, E28 and E80.
+- **Mejora / Improvement:** El panel carga con el interruptor en OFF / The panel charges with the switch OFF.
+- **Cambio / Changed:** PCB de 4 capas / 4-layer PCB.
 
 ### 🚧 v1.2.1 - Por testear / Untested
 - **Corregido / Fixed:** Corregido problema de conexión que impedía el uso del HT RA62 / Fixed connection issue preventing the use of the HT RA62.

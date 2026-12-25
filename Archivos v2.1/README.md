@@ -49,8 +49,8 @@
 ### Montaje
 1. Graba el ATtiny1616 (ver [documentación](DOCUMENTACION.md#firmware-del-attiny1616--attiny1616-firmware)). Sin su firmware la placa carga, pero sin MPPT.
 2. Suelda interruptor, BMS y portapilas. Respeta la polaridad marcada en la cara inferior.
-3. **Sin la radio montada**, coloca las baterías, enciende y mide la salida en el pad `3.3/5V`: unos 3,3 V con JP1 abierto o unos 4,9 V con JP1 cerrado.
-4. Conecta el panel y comprueba que carga.
+3. **Sin la radio montada**, coloca las baterías, enciende y mide la salida en el pad `3.3/5V`: unos 3,3 V con JP1 abierto o unos 4,9 V con JP1 cerrado. Si no hay tensión, el BMS puede estar dormido: conecta el panel para activarlo.
+4. Con el panel conectado, comprueba que carga.
 5. Suelda el Pro Micro y la radio. En la v2.1, si usas E22 o E22P, puentea el selector según el modelo rotulado en la placa.
 6. **Comprueba el pin 1 de la radio.** El LoRa1121F33 y el E28 también encajan girados 180°.
 7. Conecta siempre la antena antes de encender.
@@ -96,8 +96,8 @@
 ### Assembly
 1. Flash the ATtiny1616 (see the [documentation](DOCUMENTACION.md#firmware-del-attiny1616--attiny1616-firmware)). Without its firmware the board charges, but without MPPT.
 2. Solder the switch, BMS and battery holders. Follow the polarity marked on the bottom side.
-3. **With no radio fitted**, insert the batteries, switch on and measure the `3.3/5V` pad: about 3.3 V with JP1 open, or about 4.9 V with JP1 closed.
-4. Connect the panel and check that it charges.
+3. **With no radio fitted**, insert the batteries, switch on and measure the `3.3/5V` pad: about 3.3 V with JP1 open, or about 4.9 V with JP1 closed. If there is no voltage, the BMS may be asleep: connect the panel to wake it up.
+4. With the panel connected, check that it charges.
 5. Solder the Pro Micro and the radio. On the v2.1, if you use an E22 or E22P, bridge the selector for the model printed on the board.
 6. **Check the radio's pin 1.** The LoRa1121F33 and the E28 also fit when rotated 180°.
 7. Always connect the antenna before powering on.
