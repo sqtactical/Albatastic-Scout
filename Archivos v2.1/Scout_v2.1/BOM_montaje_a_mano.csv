@@ -1,0 +1,13 @@
+﻿Comment,Designator,Footprint,LCSC Part #,MPN / nota,Cantidad
+Pro Micro nRF52840,U5,ProMicro_nRF52840,,Pro Micro nRF52840 (nice!nano compatible),1
+E22 / E22P,U6,E22_E22P,,Ebyte E22-900M30S / E22P-868M30S,1
+E80,U7,E80,,Ebyte E80-900M2213S,1
+HT-RA62,U4,HT-RA62,,Heltec HT-RA62,1
+E28,U9,E28,,Ebyte E28-2G4M27SX,1
+BMS 1S,U19,BMS_1S,,Modulo BMS 1S 18650,1
+ON/OFF,SW2,SW_SS12D10,C48601059,SS12D10G5,1
+RESET,SW1,SW_Reset,,Pulsador 4x3mm,1
+BME280,U20,BME280,,Modulo BME280,1
+18650,"BT1,BT2",BH-18650,,BH-18650,2
+GPS,J2,PinHeader_1x05_P2.54mm_Vertical,,Tira 1x5 2.54mm,1
+I2C,J4,PinHeader_1x04_P2.54mm_Vertical,,Tira 1x4 2.54mm,1
